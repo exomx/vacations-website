@@ -1,6 +1,6 @@
 # About this repository
 
-This repository is only intended for developers as there is virtually no way to 'release' it as a binary.
+This repository is only intended for developers; no binary or container is provided at this time.
 
 This repository requires a MySQL database to function properly; the database must be constructed in accordance with the implied schema in the applicable Java files which are to handle said schema. This repository uses SpringBoot to deliver a webpage which allows users to select a vacation and specific activty (excursion) within that vacation; the SQL databse provides these vacations and activites.
 
